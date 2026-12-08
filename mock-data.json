@@ -1,0 +1,139 @@
+{
+  "site": {
+    "title": "錦州社宅好鄰居",
+    "liffId": "2013070396-x6tfmnSa"
+  },
+  "events": [
+    {
+      "id": "jinlaishi",
+      "type": "potluck",
+      "name": "錦來食：巷仔內的好味道",
+      "date": "12/13 (六) 18:30",
+      "place": "3F 多功能會議室",
+      "host": "錦來食團隊",
+      "timePlace": "12/13 (六) 18:30 · 3F 多功能會議室",
+      "capacity": 24,
+      "baseCount": 0,
+      "featured": true,
+      "thumbClass": "thumb-coral",
+      "badgeClass": "q-coral",
+      "btnClass": "",
+      "icon": "potluck"
+    },
+    {
+      "id": "stretch",
+      "type": "standard",
+      "name": "週末樂齡伸展操",
+      "date": "12/20 (六) 10:00",
+      "place": "B1 活動教室",
+      "host": "健康活力組",
+      "timePlace": "12/20 (六) 10:00 · B1 活動教室",
+      "capacity": 20,
+      "baseCount": 14,
+      "featured": false,
+      "thumbClass": "thumb-mint",
+      "badgeClass": "q-sun",
+      "btnClass": "btn-mint",
+      "icon": "stretch"
+    },
+    {
+      "id": "herb",
+      "type": "standard",
+      "name": "陽台香草植栽工作坊",
+      "date": "12/27 (六) 14:30",
+      "place": "RF 空中花園",
+      "host": "綠化共好組",
+      "timePlace": "12/27 (六) 14:30 · RF 空中花園",
+      "capacity": 15,
+      "baseCount": 6,
+      "featured": false,
+      "thumbClass": "thumb-sun",
+      "badgeClass": "q-mint",
+      "btnClass": "btn-sun",
+      "icon": "herb"
+    }
+  ],
+  "pastEvents": [
+    {
+      "name": "錦州暖身茶會：鄰里相見歡",
+      "meta": "11/15 · 3F 交流大廳 · 18 戶"
+    },
+    {
+      "name": "親子繪本共讀試辦場",
+      "meta": "11/29 · 4F 幼兒閱覽室 · 12 組"
+    }
+  ],
+  "foodList": [
+    {
+      "id": "F001",
+      "resident": "3F 林小姐",
+      "headcount": 2,
+      "dishName": "老牌魯肉飯便當組"
+    },
+    {
+      "id": "F002",
+      "resident": "5F 郭先生",
+      "headcount": 2,
+      "dishName": "台南米糕＋滷蛋"
+    },
+    {
+      "id": "F003",
+      "resident": "6F 許先生",
+      "headcount": 1,
+      "dishName": "清炒高麗菜與季節時蔬"
+    },
+    {
+      "id": "F004",
+      "resident": "7F 陳先生",
+      "headcount": 2,
+      "dishName": "晴光市場紅豆餅組合"
+    },
+    {
+      "id": "F005",
+      "resident": "9F 廖小姐",
+      "headcount": 2,
+      "dishName": "香煎手工黑豬肉水餃"
+    },
+    {
+      "id": "F006",
+      "resident": "10F 鄭先生",
+      "headcount": 1,
+      "dishName": "手工古早味豆花配芋圓"
+    },
+    {
+      "id": "F007",
+      "resident": "11F 蔡小姐",
+      "headcount": 2,
+      "dishName": "日式柴魚胡麻豆腐"
+    },
+    {
+      "id": "F008",
+      "resident": "12F 張媽媽",
+      "headcount": 2,
+      "dishName": "涼拌爽脆小黃瓜＋蒜香毛豆"
+    }
+  ],
+  "wishes": [
+    {
+      "id": "W001",
+      "type": "活動許願",
+      "resident": "住戶匿名",
+      "content": "希望冬至那週能一起辦手切紅白湯圓共食！",
+      "status": "已排入 12 月規劃"
+    },
+    {
+      "id": "W002",
+      "type": "場地建議",
+      "resident": "住戶匿名",
+      "content": "3F 會議室投影機接 Mac 轉接頭操作說明",
+      "status": "已放置教學立牌"
+    },
+    {
+      "id": "W003",
+      "type": "好物共享",
+      "resident": "4F 鄰居",
+      "content": "家裡有多一台 8 成新豆漿機，歡迎鄰居免費借用",
+      "status": "4F 趙先生借用中"
+    }
+  ]
+}
